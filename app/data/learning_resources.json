@@ -1,0 +1,1913 @@
+[
+  {
+    "external_id": "res-0001",
+    "title": "Statistics Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 33.5,
+    "required_skills": [
+      "Statistics",
+      "Probability"
+    ],
+    "provider": "freeCodeCamp",
+    "url": "https://example-learning.com/course/1",
+    "description": "A intermediate-level course covering Statistics, designed to help learners build practical, job-ready proficiency in Statistics through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0002",
+    "title": "Build a Real-World Statistics Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 21.6,
+    "required_skills": [
+      "Statistics",
+      "Probability"
+    ],
+    "provider": "GitHub",
+    "url": "https://example-learning.com/project/2",
+    "description": "A advanced-level project covering Statistics, designed to help learners build practical, job-ready proficiency in Statistics through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0003",
+    "title": "The Statistics Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 20.0,
+    "required_skills": [
+      "Statistics",
+      "Probability"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/3",
+    "description": "A intermediate-level book covering Statistics, designed to help learners build practical, job-ready proficiency in Statistics through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0004",
+    "title": "A Practical Guide to Statistics",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 32.6,
+    "required_skills": [
+      "Statistics",
+      "Probability"
+    ],
+    "provider": "Medium",
+    "url": "https://example-learning.com/article/4",
+    "description": "A advanced-level article covering Statistics, designed to help learners build practical, job-ready proficiency in Statistics through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0005",
+    "title": "Linear Algebra Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 13.7,
+    "required_skills": [
+      "Linear Algebra",
+      "Mathematics"
+    ],
+    "provider": "DeepLearning.AI",
+    "url": "https://example-learning.com/course/5",
+    "description": "A beginner-level course covering Linear Algebra, designed to help learners build practical, job-ready proficiency in Linear Algebra through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0006",
+    "title": "Build a Real-World Linear Algebra Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 6.6,
+    "required_skills": [
+      "Linear Algebra",
+      "Mathematics"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/6",
+    "description": "A advanced-level project covering Linear Algebra, designed to help learners build practical, job-ready proficiency in Linear Algebra through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0007",
+    "title": "The Linear Algebra Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 6.2,
+    "required_skills": [
+      "Linear Algebra",
+      "Mathematics"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/7",
+    "description": "A intermediate-level book covering Linear Algebra, designed to help learners build practical, job-ready proficiency in Linear Algebra through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0008",
+    "title": "A Practical Guide to Linear Algebra",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 28.7,
+    "required_skills": [
+      "Linear Algebra",
+      "Mathematics"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/8",
+    "description": "A intermediate-level article covering Linear Algebra, designed to help learners build practical, job-ready proficiency in Linear Algebra through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0009",
+    "title": "Machine Learning Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 13.1,
+    "required_skills": [
+      "Machine Learning",
+      "Python",
+      "Statistics"
+    ],
+    "provider": "YouTube",
+    "url": "https://example-learning.com/course/9",
+    "description": "A beginner-level course covering Machine Learning, designed to help learners build practical, job-ready proficiency in Machine Learning through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0010",
+    "title": "Build a Real-World Machine Learning Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 23.6,
+    "required_skills": [
+      "Machine Learning",
+      "Python",
+      "Statistics"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/10",
+    "description": "A advanced-level project covering Machine Learning, designed to help learners build practical, job-ready proficiency in Machine Learning through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0011",
+    "title": "The Machine Learning Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 18.6,
+    "required_skills": [
+      "Machine Learning",
+      "Python",
+      "Statistics"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/11",
+    "description": "A beginner-level book covering Machine Learning, designed to help learners build practical, job-ready proficiency in Machine Learning through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0012",
+    "title": "A Practical Guide to Machine Learning",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 18.6,
+    "required_skills": [
+      "Machine Learning",
+      "Python",
+      "Statistics"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/12",
+    "description": "A beginner-level article covering Machine Learning, designed to help learners build practical, job-ready proficiency in Machine Learning through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0013",
+    "title": "Deep Learning Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 16.5,
+    "required_skills": [
+      "Deep Learning",
+      "Python",
+      "Machine Learning"
+    ],
+    "provider": "Udemy",
+    "url": "https://example-learning.com/course/13",
+    "description": "A intermediate-level course covering Deep Learning, designed to help learners build practical, job-ready proficiency in Deep Learning through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0014",
+    "title": "Build a Real-World Deep Learning Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 4.9,
+    "required_skills": [
+      "Deep Learning",
+      "Python",
+      "Machine Learning"
+    ],
+    "provider": "Frontend Mentor",
+    "url": "https://example-learning.com/project/14",
+    "description": "A advanced-level project covering Deep Learning, designed to help learners build practical, job-ready proficiency in Deep Learning through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0015",
+    "title": "The Deep Learning Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 16.0,
+    "required_skills": [
+      "Deep Learning",
+      "Python",
+      "Machine Learning"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/15",
+    "description": "A beginner-level book covering Deep Learning, designed to help learners build practical, job-ready proficiency in Deep Learning through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0016",
+    "title": "A Practical Guide to Deep Learning",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 12.3,
+    "required_skills": [
+      "Deep Learning",
+      "Python",
+      "Machine Learning"
+    ],
+    "provider": "Medium",
+    "url": "https://example-learning.com/article/16",
+    "description": "A advanced-level article covering Deep Learning, designed to help learners build practical, job-ready proficiency in Deep Learning through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0017",
+    "title": "TensorFlow Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 23.5,
+    "required_skills": [
+      "TensorFlow",
+      "Python",
+      "Deep Learning"
+    ],
+    "provider": "DeepLearning.AI",
+    "url": "https://example-learning.com/course/17",
+    "description": "A beginner-level course covering TensorFlow, designed to help learners build practical, job-ready proficiency in TensorFlow through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0018",
+    "title": "Build a Real-World TensorFlow Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 19.9,
+    "required_skills": [
+      "TensorFlow",
+      "Python",
+      "Deep Learning"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/18",
+    "description": "A advanced-level project covering TensorFlow, designed to help learners build practical, job-ready proficiency in TensorFlow through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0019",
+    "title": "The TensorFlow Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 39.8,
+    "required_skills": [
+      "TensorFlow",
+      "Python",
+      "Deep Learning"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/19",
+    "description": "A advanced-level book covering TensorFlow, designed to help learners build practical, job-ready proficiency in TensorFlow through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0020",
+    "title": "A Practical Guide to TensorFlow",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 30.4,
+    "required_skills": [
+      "TensorFlow",
+      "Python",
+      "Deep Learning"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/20",
+    "description": "A intermediate-level article covering TensorFlow, designed to help learners build practical, job-ready proficiency in TensorFlow through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0021",
+    "title": "PyTorch Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 24.2,
+    "required_skills": [
+      "PyTorch",
+      "Python",
+      "Deep Learning"
+    ],
+    "provider": "freeCodeCamp",
+    "url": "https://example-learning.com/course/21",
+    "description": "A beginner-level course covering PyTorch, designed to help learners build practical, job-ready proficiency in PyTorch through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0022",
+    "title": "Build a Real-World PyTorch Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 5.5,
+    "required_skills": [
+      "PyTorch",
+      "Python",
+      "Deep Learning"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/22",
+    "description": "A intermediate-level project covering PyTorch, designed to help learners build practical, job-ready proficiency in PyTorch through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0023",
+    "title": "The PyTorch Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 16.9,
+    "required_skills": [
+      "PyTorch",
+      "Python",
+      "Deep Learning"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/23",
+    "description": "A advanced-level book covering PyTorch, designed to help learners build practical, job-ready proficiency in PyTorch through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0024",
+    "title": "A Practical Guide to PyTorch",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 15.1,
+    "required_skills": [
+      "PyTorch",
+      "Python",
+      "Deep Learning"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/24",
+    "description": "A intermediate-level article covering PyTorch, designed to help learners build practical, job-ready proficiency in PyTorch through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0025",
+    "title": "Docker Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 30.0,
+    "required_skills": [
+      "Docker",
+      "Linux"
+    ],
+    "provider": "freeCodeCamp",
+    "url": "https://example-learning.com/course/25",
+    "description": "A intermediate-level course covering Docker, designed to help learners build practical, job-ready proficiency in Docker through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0026",
+    "title": "Build a Real-World Docker Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 34.5,
+    "required_skills": [
+      "Docker",
+      "Linux"
+    ],
+    "provider": "GitHub",
+    "url": "https://example-learning.com/project/26",
+    "description": "A advanced-level project covering Docker, designed to help learners build practical, job-ready proficiency in Docker through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0027",
+    "title": "The Docker Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 35.8,
+    "required_skills": [
+      "Docker",
+      "Linux"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/27",
+    "description": "A beginner-level book covering Docker, designed to help learners build practical, job-ready proficiency in Docker through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0028",
+    "title": "A Practical Guide to Docker",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 32.5,
+    "required_skills": [
+      "Docker",
+      "Linux"
+    ],
+    "provider": "Medium",
+    "url": "https://example-learning.com/article/28",
+    "description": "A beginner-level article covering Docker, designed to help learners build practical, job-ready proficiency in Docker through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0029",
+    "title": "AWS Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 5.1,
+    "required_skills": [
+      "AWS",
+      "Cloud (AWS/GCP/Azure)"
+    ],
+    "provider": "MIT OpenCourseWare",
+    "url": "https://example-learning.com/course/29",
+    "description": "A beginner-level course covering AWS, designed to help learners build practical, job-ready proficiency in AWS through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0030",
+    "title": "Build a Real-World AWS Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 29.5,
+    "required_skills": [
+      "AWS",
+      "Cloud (AWS/GCP/Azure)"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/30",
+    "description": "A advanced-level project covering AWS, designed to help learners build practical, job-ready proficiency in AWS through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0031",
+    "title": "The AWS Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 23.4,
+    "required_skills": [
+      "AWS",
+      "Cloud (AWS/GCP/Azure)"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/31",
+    "description": "A beginner-level book covering AWS, designed to help learners build practical, job-ready proficiency in AWS through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0032",
+    "title": "A Practical Guide to AWS",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 26.4,
+    "required_skills": [
+      "AWS",
+      "Cloud (AWS/GCP/Azure)"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/32",
+    "description": "A advanced-level article covering AWS, designed to help learners build practical, job-ready proficiency in AWS through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0033",
+    "title": "SQL Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 37.4,
+    "required_skills": [
+      "SQL"
+    ],
+    "provider": "Coursera",
+    "url": "https://example-learning.com/course/33",
+    "description": "A beginner-level course covering SQL, designed to help learners build practical, job-ready proficiency in SQL through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0034",
+    "title": "Build a Real-World SQL Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 23.2,
+    "required_skills": [
+      "SQL"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/34",
+    "description": "A intermediate-level project covering SQL, designed to help learners build practical, job-ready proficiency in SQL through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0035",
+    "title": "The SQL Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 30.4,
+    "required_skills": [
+      "SQL"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/35",
+    "description": "A beginner-level book covering SQL, designed to help learners build practical, job-ready proficiency in SQL through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0036",
+    "title": "A Practical Guide to SQL",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 6.2,
+    "required_skills": [
+      "SQL"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/36",
+    "description": "A advanced-level article covering SQL, designed to help learners build practical, job-ready proficiency in SQL through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0037",
+    "title": "Pandas Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "advanced",
+    "estimated_hours": 38.6,
+    "required_skills": [
+      "Pandas",
+      "Python"
+    ],
+    "provider": "Coursera",
+    "url": "https://example-learning.com/course/37",
+    "description": "A advanced-level course covering Pandas, designed to help learners build practical, job-ready proficiency in Pandas through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0038",
+    "title": "Build a Real-World Pandas Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 24.9,
+    "required_skills": [
+      "Pandas",
+      "Python"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/38",
+    "description": "A intermediate-level project covering Pandas, designed to help learners build practical, job-ready proficiency in Pandas through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0039",
+    "title": "The Pandas Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 39.9,
+    "required_skills": [
+      "Pandas",
+      "Python"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/39",
+    "description": "A beginner-level book covering Pandas, designed to help learners build practical, job-ready proficiency in Pandas through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0040",
+    "title": "A Practical Guide to Pandas",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 27.2,
+    "required_skills": [
+      "Pandas",
+      "Python"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/40",
+    "description": "A beginner-level article covering Pandas, designed to help learners build practical, job-ready proficiency in Pandas through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0041",
+    "title": "NumPy Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 14.0,
+    "required_skills": [
+      "NumPy",
+      "Python"
+    ],
+    "provider": "DeepLearning.AI",
+    "url": "https://example-learning.com/course/41",
+    "description": "A intermediate-level course covering NumPy, designed to help learners build practical, job-ready proficiency in NumPy through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0042",
+    "title": "Build a Real-World NumPy Project",
+    "category": "project",
+    "difficulty": "beginner",
+    "estimated_hours": 18.8,
+    "required_skills": [
+      "NumPy",
+      "Python"
+    ],
+    "provider": "Frontend Mentor",
+    "url": "https://example-learning.com/project/42",
+    "description": "A beginner-level project covering NumPy, designed to help learners build practical, job-ready proficiency in NumPy through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0043",
+    "title": "The NumPy Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 30.7,
+    "required_skills": [
+      "NumPy",
+      "Python"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/43",
+    "description": "A advanced-level book covering NumPy, designed to help learners build practical, job-ready proficiency in NumPy through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0044",
+    "title": "A Practical Guide to NumPy",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 15.0,
+    "required_skills": [
+      "NumPy",
+      "Python"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/44",
+    "description": "A beginner-level article covering NumPy, designed to help learners build practical, job-ready proficiency in NumPy through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0045",
+    "title": "Data Visualization Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 5.9,
+    "required_skills": [
+      "Data Visualization",
+      "Python"
+    ],
+    "provider": "YouTube",
+    "url": "https://example-learning.com/course/45",
+    "description": "A intermediate-level course covering Data Visualization, designed to help learners build practical, job-ready proficiency in Data Visualization through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0046",
+    "title": "Build a Real-World Data Visualization Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 18.9,
+    "required_skills": [
+      "Data Visualization",
+      "Python"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/46",
+    "description": "A advanced-level project covering Data Visualization, designed to help learners build practical, job-ready proficiency in Data Visualization through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0047",
+    "title": "The Data Visualization Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 8.5,
+    "required_skills": [
+      "Data Visualization",
+      "Python"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/47",
+    "description": "A intermediate-level book covering Data Visualization, designed to help learners build practical, job-ready proficiency in Data Visualization through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0048",
+    "title": "A Practical Guide to Data Visualization",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 36.2,
+    "required_skills": [
+      "Data Visualization",
+      "Python"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/48",
+    "description": "A advanced-level article covering Data Visualization, designed to help learners build practical, job-ready proficiency in Data Visualization through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0049",
+    "title": "Tableau Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 17.5,
+    "required_skills": [
+      "Tableau"
+    ],
+    "provider": "YouTube",
+    "url": "https://example-learning.com/course/49",
+    "description": "A intermediate-level course covering Tableau, designed to help learners build practical, job-ready proficiency in Tableau through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0050",
+    "title": "Build a Real-World Tableau Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 23.1,
+    "required_skills": [
+      "Tableau"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/50",
+    "description": "A advanced-level project covering Tableau, designed to help learners build practical, job-ready proficiency in Tableau through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0051",
+    "title": "The Tableau Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 33.1,
+    "required_skills": [
+      "Tableau"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/51",
+    "description": "A intermediate-level book covering Tableau, designed to help learners build practical, job-ready proficiency in Tableau through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0052",
+    "title": "A Practical Guide to Tableau",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 2.6,
+    "required_skills": [
+      "Tableau"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/52",
+    "description": "A intermediate-level article covering Tableau, designed to help learners build practical, job-ready proficiency in Tableau through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0053",
+    "title": "Power BI Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 16.3,
+    "required_skills": [
+      "Power BI"
+    ],
+    "provider": "YouTube",
+    "url": "https://example-learning.com/course/53",
+    "description": "A intermediate-level course covering Power BI, designed to help learners build practical, job-ready proficiency in Power BI through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0054",
+    "title": "Build a Real-World Power BI Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 8.7,
+    "required_skills": [
+      "Power BI"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/54",
+    "description": "A intermediate-level project covering Power BI, designed to help learners build practical, job-ready proficiency in Power BI through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0055",
+    "title": "The Power BI Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 9.2,
+    "required_skills": [
+      "Power BI"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/55",
+    "description": "A intermediate-level book covering Power BI, designed to help learners build practical, job-ready proficiency in Power BI through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0056",
+    "title": "A Practical Guide to Power BI",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 22.3,
+    "required_skills": [
+      "Power BI"
+    ],
+    "provider": "Medium",
+    "url": "https://example-learning.com/article/56",
+    "description": "A beginner-level article covering Power BI, designed to help learners build practical, job-ready proficiency in Power BI through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0057",
+    "title": "JavaScript Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 11.3,
+    "required_skills": [
+      "JavaScript"
+    ],
+    "provider": "MIT OpenCourseWare",
+    "url": "https://example-learning.com/course/57",
+    "description": "A intermediate-level course covering JavaScript, designed to help learners build practical, job-ready proficiency in JavaScript through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0058",
+    "title": "Build a Real-World JavaScript Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 17.2,
+    "required_skills": [
+      "JavaScript"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/58",
+    "description": "A intermediate-level project covering JavaScript, designed to help learners build practical, job-ready proficiency in JavaScript through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0059",
+    "title": "The JavaScript Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 26.6,
+    "required_skills": [
+      "JavaScript"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/59",
+    "description": "A advanced-level book covering JavaScript, designed to help learners build practical, job-ready proficiency in JavaScript through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0060",
+    "title": "A Practical Guide to JavaScript",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 17.5,
+    "required_skills": [
+      "JavaScript"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/60",
+    "description": "A beginner-level article covering JavaScript, designed to help learners build practical, job-ready proficiency in JavaScript through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0061",
+    "title": "TypeScript Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "advanced",
+    "estimated_hours": 8.3,
+    "required_skills": [
+      "TypeScript",
+      "JavaScript"
+    ],
+    "provider": "YouTube",
+    "url": "https://example-learning.com/course/61",
+    "description": "A advanced-level course covering TypeScript, designed to help learners build practical, job-ready proficiency in TypeScript through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0062",
+    "title": "Build a Real-World TypeScript Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 14.3,
+    "required_skills": [
+      "TypeScript",
+      "JavaScript"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/62",
+    "description": "A advanced-level project covering TypeScript, designed to help learners build practical, job-ready proficiency in TypeScript through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0063",
+    "title": "The TypeScript Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 40.0,
+    "required_skills": [
+      "TypeScript",
+      "JavaScript"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/63",
+    "description": "A advanced-level book covering TypeScript, designed to help learners build practical, job-ready proficiency in TypeScript through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0064",
+    "title": "A Practical Guide to TypeScript",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 27.8,
+    "required_skills": [
+      "TypeScript",
+      "JavaScript"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/64",
+    "description": "A intermediate-level article covering TypeScript, designed to help learners build practical, job-ready proficiency in TypeScript through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0065",
+    "title": "React Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 36.4,
+    "required_skills": [
+      "React",
+      "JavaScript"
+    ],
+    "provider": "MIT OpenCourseWare",
+    "url": "https://example-learning.com/course/65",
+    "description": "A beginner-level course covering React, designed to help learners build practical, job-ready proficiency in React through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0066",
+    "title": "Build a Real-World React Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 34.5,
+    "required_skills": [
+      "React",
+      "JavaScript"
+    ],
+    "provider": "Frontend Mentor",
+    "url": "https://example-learning.com/project/66",
+    "description": "A intermediate-level project covering React, designed to help learners build practical, job-ready proficiency in React through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0067",
+    "title": "The React Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 12.4,
+    "required_skills": [
+      "React",
+      "JavaScript"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/67",
+    "description": "A advanced-level book covering React, designed to help learners build practical, job-ready proficiency in React through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0068",
+    "title": "A Practical Guide to React",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 9.7,
+    "required_skills": [
+      "React",
+      "JavaScript"
+    ],
+    "provider": "Medium",
+    "url": "https://example-learning.com/article/68",
+    "description": "A beginner-level article covering React, designed to help learners build practical, job-ready proficiency in React through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0069",
+    "title": "Node.js Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 13.2,
+    "required_skills": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "provider": "Udemy",
+    "url": "https://example-learning.com/course/69",
+    "description": "A beginner-level course covering Node.js, designed to help learners build practical, job-ready proficiency in Node.js through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0070",
+    "title": "Build a Real-World Node.js Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 12.0,
+    "required_skills": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/70",
+    "description": "A intermediate-level project covering Node.js, designed to help learners build practical, job-ready proficiency in Node.js through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0071",
+    "title": "The Node.js Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 17.5,
+    "required_skills": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/71",
+    "description": "A intermediate-level book covering Node.js, designed to help learners build practical, job-ready proficiency in Node.js through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0072",
+    "title": "A Practical Guide to Node.js",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 23.2,
+    "required_skills": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/72",
+    "description": "A intermediate-level article covering Node.js, designed to help learners build practical, job-ready proficiency in Node.js through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0073",
+    "title": "System Design Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 17.6,
+    "required_skills": [
+      "System Design"
+    ],
+    "provider": "Stanford Online",
+    "url": "https://example-learning.com/course/73",
+    "description": "A intermediate-level course covering System Design, designed to help learners build practical, job-ready proficiency in System Design through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0074",
+    "title": "Build a Real-World System Design Project",
+    "category": "project",
+    "difficulty": "beginner",
+    "estimated_hours": 28.9,
+    "required_skills": [
+      "System Design"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/74",
+    "description": "A beginner-level project covering System Design, designed to help learners build practical, job-ready proficiency in System Design through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0075",
+    "title": "The System Design Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 8.9,
+    "required_skills": [
+      "System Design"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/75",
+    "description": "A advanced-level book covering System Design, designed to help learners build practical, job-ready proficiency in System Design through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0076",
+    "title": "A Practical Guide to System Design",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 10.2,
+    "required_skills": [
+      "System Design"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/76",
+    "description": "A intermediate-level article covering System Design, designed to help learners build practical, job-ready proficiency in System Design through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0077",
+    "title": "Kubernetes Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "advanced",
+    "estimated_hours": 33.0,
+    "required_skills": [
+      "Kubernetes",
+      "Docker"
+    ],
+    "provider": "MIT OpenCourseWare",
+    "url": "https://example-learning.com/course/77",
+    "description": "A advanced-level course covering Kubernetes, designed to help learners build practical, job-ready proficiency in Kubernetes through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0078",
+    "title": "Build a Real-World Kubernetes Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 13.8,
+    "required_skills": [
+      "Kubernetes",
+      "Docker"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/78",
+    "description": "A advanced-level project covering Kubernetes, designed to help learners build practical, job-ready proficiency in Kubernetes through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0079",
+    "title": "The Kubernetes Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 27.1,
+    "required_skills": [
+      "Kubernetes",
+      "Docker"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/79",
+    "description": "A intermediate-level book covering Kubernetes, designed to help learners build practical, job-ready proficiency in Kubernetes through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0080",
+    "title": "A Practical Guide to Kubernetes",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 4.9,
+    "required_skills": [
+      "Kubernetes",
+      "Docker"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/80",
+    "description": "A advanced-level article covering Kubernetes, designed to help learners build practical, job-ready proficiency in Kubernetes through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0081",
+    "title": "CI/CD Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "beginner",
+    "estimated_hours": 15.7,
+    "required_skills": [
+      "CI/CD",
+      "Docker"
+    ],
+    "provider": "Stanford Online",
+    "url": "https://example-learning.com/course/81",
+    "description": "A beginner-level course covering CI/CD, designed to help learners build practical, job-ready proficiency in CI/CD through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0082",
+    "title": "Build a Real-World CI/CD Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 2.9,
+    "required_skills": [
+      "CI/CD",
+      "Docker"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/82",
+    "description": "A intermediate-level project covering CI/CD, designed to help learners build practical, job-ready proficiency in CI/CD through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0083",
+    "title": "The CI/CD Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 9.2,
+    "required_skills": [
+      "CI/CD",
+      "Docker"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/83",
+    "description": "A advanced-level book covering CI/CD, designed to help learners build practical, job-ready proficiency in CI/CD through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0084",
+    "title": "A Practical Guide to CI/CD",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 29.1,
+    "required_skills": [
+      "CI/CD",
+      "Docker"
+    ],
+    "provider": "Medium",
+    "url": "https://example-learning.com/article/84",
+    "description": "A intermediate-level article covering CI/CD, designed to help learners build practical, job-ready proficiency in CI/CD through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0085",
+    "title": "Terraform Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 23.0,
+    "required_skills": [
+      "Terraform",
+      "AWS"
+    ],
+    "provider": "Stanford Online",
+    "url": "https://example-learning.com/course/85",
+    "description": "A intermediate-level course covering Terraform, designed to help learners build practical, job-ready proficiency in Terraform through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0086",
+    "title": "Build a Real-World Terraform Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 9.7,
+    "required_skills": [
+      "Terraform",
+      "AWS"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/86",
+    "description": "A intermediate-level project covering Terraform, designed to help learners build practical, job-ready proficiency in Terraform through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0087",
+    "title": "The Terraform Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 34.5,
+    "required_skills": [
+      "Terraform",
+      "AWS"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/87",
+    "description": "A intermediate-level book covering Terraform, designed to help learners build practical, job-ready proficiency in Terraform through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0088",
+    "title": "A Practical Guide to Terraform",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 5.9,
+    "required_skills": [
+      "Terraform",
+      "AWS"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/88",
+    "description": "A beginner-level article covering Terraform, designed to help learners build practical, job-ready proficiency in Terraform through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0089",
+    "title": "LangChain Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "advanced",
+    "estimated_hours": 2.9,
+    "required_skills": [
+      "LangChain",
+      "Python",
+      "Machine Learning"
+    ],
+    "provider": "freeCodeCamp",
+    "url": "https://example-learning.com/course/89",
+    "description": "A advanced-level course covering LangChain, designed to help learners build practical, job-ready proficiency in LangChain through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0090",
+    "title": "Build a Real-World LangChain Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 32.2,
+    "required_skills": [
+      "LangChain",
+      "Python",
+      "Machine Learning"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/90",
+    "description": "A intermediate-level project covering LangChain, designed to help learners build practical, job-ready proficiency in LangChain through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0091",
+    "title": "The LangChain Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 9.7,
+    "required_skills": [
+      "LangChain",
+      "Python",
+      "Machine Learning"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/91",
+    "description": "A beginner-level book covering LangChain, designed to help learners build practical, job-ready proficiency in LangChain through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0092",
+    "title": "A Practical Guide to LangChain",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 9.7,
+    "required_skills": [
+      "LangChain",
+      "Python",
+      "Machine Learning"
+    ],
+    "provider": "Medium",
+    "url": "https://example-learning.com/article/92",
+    "description": "A advanced-level article covering LangChain, designed to help learners build practical, job-ready proficiency in LangChain through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0093",
+    "title": "Vector Databases Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "advanced",
+    "estimated_hours": 3.5,
+    "required_skills": [
+      "Vector Databases",
+      "Python"
+    ],
+    "provider": "Coursera",
+    "url": "https://example-learning.com/course/93",
+    "description": "A advanced-level course covering Vector Databases, designed to help learners build practical, job-ready proficiency in Vector Databases through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0094",
+    "title": "Build a Real-World Vector Databases Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 28.1,
+    "required_skills": [
+      "Vector Databases",
+      "Python"
+    ],
+    "provider": "Frontend Mentor",
+    "url": "https://example-learning.com/project/94",
+    "description": "A intermediate-level project covering Vector Databases, designed to help learners build practical, job-ready proficiency in Vector Databases through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0095",
+    "title": "The Vector Databases Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 24.4,
+    "required_skills": [
+      "Vector Databases",
+      "Python"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/95",
+    "description": "A beginner-level book covering Vector Databases, designed to help learners build practical, job-ready proficiency in Vector Databases through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0096",
+    "title": "A Practical Guide to Vector Databases",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 29.3,
+    "required_skills": [
+      "Vector Databases",
+      "Python"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/96",
+    "description": "A intermediate-level article covering Vector Databases, designed to help learners build practical, job-ready proficiency in Vector Databases through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0097",
+    "title": "Prompt Engineering Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "advanced",
+    "estimated_hours": 10.3,
+    "required_skills": [
+      "Prompt Engineering"
+    ],
+    "provider": "MIT OpenCourseWare",
+    "url": "https://example-learning.com/course/97",
+    "description": "A advanced-level course covering Prompt Engineering, designed to help learners build practical, job-ready proficiency in Prompt Engineering through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0098",
+    "title": "Build a Real-World Prompt Engineering Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 5.1,
+    "required_skills": [
+      "Prompt Engineering"
+    ],
+    "provider": "GitHub",
+    "url": "https://example-learning.com/project/98",
+    "description": "A advanced-level project covering Prompt Engineering, designed to help learners build practical, job-ready proficiency in Prompt Engineering through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0099",
+    "title": "The Prompt Engineering Handbook",
+    "category": "book",
+    "difficulty": "beginner",
+    "estimated_hours": 22.1,
+    "required_skills": [
+      "Prompt Engineering"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/99",
+    "description": "A beginner-level book covering Prompt Engineering, designed to help learners build practical, job-ready proficiency in Prompt Engineering through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0100",
+    "title": "A Practical Guide to Prompt Engineering",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 7.1,
+    "required_skills": [
+      "Prompt Engineering"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/100",
+    "description": "A beginner-level article covering Prompt Engineering, designed to help learners build practical, job-ready proficiency in Prompt Engineering through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0101",
+    "title": "Networking Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 11.2,
+    "required_skills": [
+      "Networking"
+    ],
+    "provider": "DeepLearning.AI",
+    "url": "https://example-learning.com/course/101",
+    "description": "A intermediate-level course covering Networking, designed to help learners build practical, job-ready proficiency in Networking through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0102",
+    "title": "Build a Real-World Networking Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 32.5,
+    "required_skills": [
+      "Networking"
+    ],
+    "provider": "GitHub",
+    "url": "https://example-learning.com/project/102",
+    "description": "A advanced-level project covering Networking, designed to help learners build practical, job-ready proficiency in Networking through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0103",
+    "title": "The Networking Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 19.6,
+    "required_skills": [
+      "Networking"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/103",
+    "description": "A intermediate-level book covering Networking, designed to help learners build practical, job-ready proficiency in Networking through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0104",
+    "title": "A Practical Guide to Networking",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 2.2,
+    "required_skills": [
+      "Networking"
+    ],
+    "provider": "Medium",
+    "url": "https://example-learning.com/article/104",
+    "description": "A advanced-level article covering Networking, designed to help learners build practical, job-ready proficiency in Networking through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0105",
+    "title": "Security Fundamentals Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "advanced",
+    "estimated_hours": 5.2,
+    "required_skills": [
+      "Security Fundamentals",
+      "Networking"
+    ],
+    "provider": "freeCodeCamp",
+    "url": "https://example-learning.com/course/105",
+    "description": "A advanced-level course covering Security Fundamentals, designed to help learners build practical, job-ready proficiency in Security Fundamentals through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0106",
+    "title": "Build a Real-World Security Fundamentals Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 37.1,
+    "required_skills": [
+      "Security Fundamentals",
+      "Networking"
+    ],
+    "provider": "GitHub",
+    "url": "https://example-learning.com/project/106",
+    "description": "A advanced-level project covering Security Fundamentals, designed to help learners build practical, job-ready proficiency in Security Fundamentals through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0107",
+    "title": "The Security Fundamentals Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 39.3,
+    "required_skills": [
+      "Security Fundamentals",
+      "Networking"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/107",
+    "description": "A intermediate-level book covering Security Fundamentals, designed to help learners build practical, job-ready proficiency in Security Fundamentals through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0108",
+    "title": "A Practical Guide to Security Fundamentals",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 15.4,
+    "required_skills": [
+      "Security Fundamentals",
+      "Networking"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/108",
+    "description": "A advanced-level article covering Security Fundamentals, designed to help learners build practical, job-ready proficiency in Security Fundamentals through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0109",
+    "title": "Python Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 13.4,
+    "required_skills": [
+      "Python"
+    ],
+    "provider": "YouTube",
+    "url": "https://example-learning.com/course/109",
+    "description": "A intermediate-level course covering Python, designed to help learners build practical, job-ready proficiency in Python through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0110",
+    "title": "Build a Real-World Python Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 13.1,
+    "required_skills": [
+      "Python"
+    ],
+    "provider": "Frontend Mentor",
+    "url": "https://example-learning.com/project/110",
+    "description": "A intermediate-level project covering Python, designed to help learners build practical, job-ready proficiency in Python through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0111",
+    "title": "The Python Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 26.4,
+    "required_skills": [
+      "Python"
+    ],
+    "provider": "O'Reilly",
+    "url": "https://example-learning.com/book/111",
+    "description": "A advanced-level book covering Python, designed to help learners build practical, job-ready proficiency in Python through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0112",
+    "title": "A Practical Guide to Python",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 33.4,
+    "required_skills": [
+      "Python"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/112",
+    "description": "A intermediate-level article covering Python, designed to help learners build practical, job-ready proficiency in Python through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0113",
+    "title": "Git Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "advanced",
+    "estimated_hours": 27.2,
+    "required_skills": [
+      "Git"
+    ],
+    "provider": "freeCodeCamp",
+    "url": "https://example-learning.com/course/113",
+    "description": "A advanced-level course covering Git, designed to help learners build practical, job-ready proficiency in Git through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0114",
+    "title": "Build a Real-World Git Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 30.4,
+    "required_skills": [
+      "Git"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/114",
+    "description": "A intermediate-level project covering Git, designed to help learners build practical, job-ready proficiency in Git through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0115",
+    "title": "The Git Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 8.7,
+    "required_skills": [
+      "Git"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/115",
+    "description": "A advanced-level book covering Git, designed to help learners build practical, job-ready proficiency in Git through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0116",
+    "title": "A Practical Guide to Git",
+    "category": "article",
+    "difficulty": "advanced",
+    "estimated_hours": 20.1,
+    "required_skills": [
+      "Git"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/116",
+    "description": "A advanced-level article covering Git, designed to help learners build practical, job-ready proficiency in Git through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0117",
+    "title": "REST APIs Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 7.5,
+    "required_skills": [
+      "REST APIs"
+    ],
+    "provider": "freeCodeCamp",
+    "url": "https://example-learning.com/course/117",
+    "description": "A intermediate-level course covering REST APIs, designed to help learners build practical, job-ready proficiency in REST APIs through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0118",
+    "title": "Build a Real-World REST APIs Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 19.5,
+    "required_skills": [
+      "REST APIs"
+    ],
+    "provider": "DevChallenges",
+    "url": "https://example-learning.com/project/118",
+    "description": "A advanced-level project covering REST APIs, designed to help learners build practical, job-ready proficiency in REST APIs through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0119",
+    "title": "The REST APIs Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 15.2,
+    "required_skills": [
+      "REST APIs"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/119",
+    "description": "A intermediate-level book covering REST APIs, designed to help learners build practical, job-ready proficiency in REST APIs through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0120",
+    "title": "A Practical Guide to REST APIs",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 6.7,
+    "required_skills": [
+      "REST APIs"
+    ],
+    "provider": "Official Docs",
+    "url": "https://example-learning.com/article/120",
+    "description": "A beginner-level article covering REST APIs, designed to help learners build practical, job-ready proficiency in REST APIs through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0121",
+    "title": "PostgreSQL Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 5.1,
+    "required_skills": [
+      "PostgreSQL",
+      "SQL"
+    ],
+    "provider": "MIT OpenCourseWare",
+    "url": "https://example-learning.com/course/121",
+    "description": "A intermediate-level course covering PostgreSQL, designed to help learners build practical, job-ready proficiency in PostgreSQL through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0122",
+    "title": "Build a Real-World PostgreSQL Project",
+    "category": "project",
+    "difficulty": "advanced",
+    "estimated_hours": 5.0,
+    "required_skills": [
+      "PostgreSQL",
+      "SQL"
+    ],
+    "provider": "Kaggle",
+    "url": "https://example-learning.com/project/122",
+    "description": "A advanced-level project covering PostgreSQL, designed to help learners build practical, job-ready proficiency in PostgreSQL through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0123",
+    "title": "The PostgreSQL Handbook",
+    "category": "book",
+    "difficulty": "advanced",
+    "estimated_hours": 11.7,
+    "required_skills": [
+      "PostgreSQL",
+      "SQL"
+    ],
+    "provider": "No Starch Press",
+    "url": "https://example-learning.com/book/123",
+    "description": "A advanced-level book covering PostgreSQL, designed to help learners build practical, job-ready proficiency in PostgreSQL through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0124",
+    "title": "A Practical Guide to PostgreSQL",
+    "category": "article",
+    "difficulty": "intermediate",
+    "estimated_hours": 19.1,
+    "required_skills": [
+      "PostgreSQL",
+      "SQL"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/124",
+    "description": "A intermediate-level article covering PostgreSQL, designed to help learners build practical, job-ready proficiency in PostgreSQL through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0125",
+    "title": "Excel Masterclass: From Zero to Job-Ready",
+    "category": "course",
+    "difficulty": "intermediate",
+    "estimated_hours": 36.6,
+    "required_skills": [
+      "Excel"
+    ],
+    "provider": "Coursera",
+    "url": "https://example-learning.com/course/125",
+    "description": "A intermediate-level course covering Excel, designed to help learners build practical, job-ready proficiency in Excel through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0126",
+    "title": "Build a Real-World Excel Project",
+    "category": "project",
+    "difficulty": "intermediate",
+    "estimated_hours": 20.9,
+    "required_skills": [
+      "Excel"
+    ],
+    "provider": "GitHub",
+    "url": "https://example-learning.com/project/126",
+    "description": "A intermediate-level project covering Excel, designed to help learners build practical, job-ready proficiency in Excel through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0127",
+    "title": "The Excel Handbook",
+    "category": "book",
+    "difficulty": "intermediate",
+    "estimated_hours": 23.0,
+    "required_skills": [
+      "Excel"
+    ],
+    "provider": "Manning",
+    "url": "https://example-learning.com/book/127",
+    "description": "A intermediate-level book covering Excel, designed to help learners build practical, job-ready proficiency in Excel through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0128",
+    "title": "A Practical Guide to Excel",
+    "category": "article",
+    "difficulty": "beginner",
+    "estimated_hours": 37.6,
+    "required_skills": [
+      "Excel"
+    ],
+    "provider": "Towards Data Science",
+    "url": "https://example-learning.com/article/128",
+    "description": "A beginner-level article covering Excel, designed to help learners build practical, job-ready proficiency in Excel through hands-on exercises and real examples."
+  },
+  {
+    "external_id": "res-0129",
+    "title": "Google Cloud Certified AWS Professional",
+    "category": "certification",
+    "difficulty": "intermediate",
+    "estimated_hours": 30.2,
+    "required_skills": [
+      "AWS"
+    ],
+    "provider": "Google Cloud",
+    "url": "https://example-cert.com/129",
+    "description": "Industry-recognized certification validating professional-level expertise in AWS."
+  },
+  {
+    "external_id": "res-0130",
+    "title": "TensorFlow Certified Machine Learning Professional",
+    "category": "certification",
+    "difficulty": "intermediate",
+    "estimated_hours": 38.0,
+    "required_skills": [
+      "Machine Learning"
+    ],
+    "provider": "TensorFlow",
+    "url": "https://example-cert.com/130",
+    "description": "Industry-recognized certification validating professional-level expertise in Machine Learning."
+  },
+  {
+    "external_id": "res-0131",
+    "title": "Oracle Certified Deep Learning Professional",
+    "category": "certification",
+    "difficulty": "intermediate",
+    "estimated_hours": 37.4,
+    "required_skills": [
+      "Deep Learning"
+    ],
+    "provider": "Oracle",
+    "url": "https://example-cert.com/131",
+    "description": "Industry-recognized certification validating professional-level expertise in Deep Learning."
+  },
+  {
+    "external_id": "res-0132",
+    "title": "AWS Certified TensorFlow Professional",
+    "category": "certification",
+    "difficulty": "intermediate",
+    "estimated_hours": 31.7,
+    "required_skills": [
+      "TensorFlow"
+    ],
+    "provider": "AWS",
+    "url": "https://example-cert.com/132",
+    "description": "Industry-recognized certification validating professional-level expertise in TensorFlow."
+  },
+  {
+    "external_id": "res-0133",
+    "title": "Google Cloud Certified Kubernetes Professional",
+    "category": "certification",
+    "difficulty": "intermediate",
+    "estimated_hours": 25.5,
+    "required_skills": [
+      "Kubernetes"
+    ],
+    "provider": "Google Cloud",
+    "url": "https://example-cert.com/133",
+    "description": "Industry-recognized certification validating professional-level expertise in Kubernetes."
+  },
+  {
+    "external_id": "res-0134",
+    "title": "TensorFlow Certified Security Fundamentals Professional",
+    "category": "certification",
+    "difficulty": "intermediate",
+    "estimated_hours": 36.4,
+    "required_skills": [
+      "Security Fundamentals"
+    ],
+    "provider": "TensorFlow",
+    "url": "https://example-cert.com/134",
+    "description": "Industry-recognized certification validating professional-level expertise in Security Fundamentals."
+  },
+  {
+    "external_id": "res-0135",
+    "title": "Top Machine Learning Interview Questions",
+    "category": "interview_question_set",
+    "difficulty": "intermediate",
+    "estimated_hours": 5,
+    "required_skills": [
+      "Machine Learning"
+    ],
+    "provider": "InterviewBit",
+    "url": "https://example-interview.com/135",
+    "description": "Curated set of the most commonly asked Machine Learning interview questions with detailed answers."
+  },
+  {
+    "external_id": "res-0136",
+    "title": "Top System Design Interview Questions",
+    "category": "interview_question_set",
+    "difficulty": "intermediate",
+    "estimated_hours": 5,
+    "required_skills": [
+      "System Design"
+    ],
+    "provider": "InterviewBit",
+    "url": "https://example-interview.com/136",
+    "description": "Curated set of the most commonly asked System Design interview questions with detailed answers."
+  },
+  {
+    "external_id": "res-0137",
+    "title": "Top SQL Interview Questions",
+    "category": "interview_question_set",
+    "difficulty": "intermediate",
+    "estimated_hours": 5,
+    "required_skills": [
+      "SQL"
+    ],
+    "provider": "InterviewBit",
+    "url": "https://example-interview.com/137",
+    "description": "Curated set of the most commonly asked SQL interview questions with detailed answers."
+  },
+  {
+    "external_id": "res-0138",
+    "title": "Top React Interview Questions",
+    "category": "interview_question_set",
+    "difficulty": "intermediate",
+    "estimated_hours": 5,
+    "required_skills": [
+      "React"
+    ],
+    "provider": "InterviewBit",
+    "url": "https://example-interview.com/138",
+    "description": "Curated set of the most commonly asked React interview questions with detailed answers."
+  },
+  {
+    "external_id": "res-0139",
+    "title": "Top Python Interview Questions",
+    "category": "interview_question_set",
+    "difficulty": "intermediate",
+    "estimated_hours": 5,
+    "required_skills": [
+      "Python"
+    ],
+    "provider": "InterviewBit",
+    "url": "https://example-interview.com/139",
+    "description": "Curated set of the most commonly asked Python interview questions with detailed answers."
+  }
+]

@@ -1,0 +1,19 @@
+import type { Metadata } from "next";
+import "./globals.css";
+import NavBar from "@/components/NavBar";
+
+export const metadata: Metadata = {
+  title: "PathForge — Personalized Learning Path Generator",
+  description: "AI-powered career mentor built with RAG",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        <NavBar />
+        <main className="min-h-screen">{children}</main>
+      </body>
+    </html>
+  );
+}

@@ -1,0 +1,35 @@
+{
+  "machine learning engineer": [
+    "Python", "SQL", "Statistics", "Linear Algebra", "Pandas", "NumPy",
+    "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "Docker", "AWS"
+  ],
+  "data scientist": [
+    "Python", "SQL", "Statistics", "Pandas", "NumPy", "Machine Learning",
+    "Data Visualization", "A/B Testing", "Excel", "Communication"
+  ],
+  "data analyst": [
+    "SQL", "Excel", "Data Visualization", "Python", "Statistics", "Tableau", "Power BI"
+  ],
+  "backend developer": [
+    "Python", "SQL", "REST APIs", "Docker", "Git", "System Design", "PostgreSQL", "Cloud (AWS/GCP/Azure)"
+  ],
+  "frontend developer": [
+    "JavaScript", "TypeScript", "React", "HTML", "CSS", "Git", "REST APIs", "Testing"
+  ],
+  "full stack developer": [
+    "JavaScript", "TypeScript", "React", "Node.js", "SQL", "REST APIs", "Docker", "Git", "System Design"
+  ],
+  "devops engineer": [
+    "Linux", "Docker", "Kubernetes", "CI/CD", "AWS", "Terraform", "Bash Scripting", "Monitoring"
+  ],
+  "cloud architect": [
+    "AWS", "Azure", "GCP", "System Design", "Networking", "Security", "Terraform", "Kubernetes"
+  ],
+  "ai engineer": [
+    "Python", "Machine Learning", "Deep Learning", "LangChain", "Vector Databases",
+    "Prompt Engineering", "APIs", "Docker", "Cloud (AWS/GCP/Azure)"
+  ],
+  "cybersecurity analyst": [
+    "Networking", "Linux", "Security Fundamentals", "SIEM Tools", "Python", "Cryptography", "Incident Response"
+  ]
+}
